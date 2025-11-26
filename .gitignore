@@ -1,0 +1,31 @@
+@"
+# ----------- .NET ------------
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# ----------- React / NextJS ------------
+node_modules/
+.next/
+dist/
+out/
+
+# ----------- Environment Files ------------
+.env
+.env.local
+.env.development
+.env.production
+appsettings.*.json
+
+# ----------- Logs ------------
+*.log
+
+# ----------- OS Files ------------
+.DS_Store
+
+# ----------- Certificates -----------
+*.pfx
+*.key
+"@ > .gitignore
